@@ -1,0 +1,6 @@
+{
+  "name": "ParkLedger — Smart Parking Management",
+  "description": "Smart Parking Management and Vehicle Tracking System with vehicle registration, slot allocation, live duration and fee calculation, exit billing, revenue reporting, PDF/Excel exports, and live simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
